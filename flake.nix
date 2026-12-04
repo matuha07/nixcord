@@ -17,6 +17,9 @@
     disko.inputs.nixpkgs.follows = "nixpkgs";
 
     agenix.url = "github:ryantm/agenix";
+    agenix.inputs.nixpkgs.follows = "nixpkgs";
+
+    chaotic.url = "github:chaotic-cx/nyx/nyxpkgs-unstable";
   };
   outputs =
     {
@@ -27,6 +30,7 @@
       helium,
       agenix,
       disko,
+      chaotic,
       ...
     }@ inputs:
     {
@@ -54,6 +58,7 @@
             home-manager.users.motya = import ./modules/common/home-manager.nix;
           }
           agenix.nixosModules.default
+          chaotic.nixosModules.default
         ];
       };
 

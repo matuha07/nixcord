@@ -14,18 +14,22 @@
 
     libreoffice-stable
     krita
-    mpv
     nicotine-plus
     qbittorrent
     obs-studio
 
+
+    vlc
+
     wine64
     lutris
     protonup-qt
+    heroic
 
     file
     pciutils
     usbutils
+
   ];
 
   programs.virt-manager.enable = true;

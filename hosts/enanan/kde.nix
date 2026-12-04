@@ -12,6 +12,7 @@
     kdePackages.kdenlive
     kdePackages.partitionmanager
     kdePackages.kdeconnect-kde
+    kdePackages.audiocd-kio
   ];
 
   environment.plasma6.excludePackages = [

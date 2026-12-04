@@ -7,5 +7,7 @@
     liberation_ttf
     corefonts
     nerd-fonts.jetbrains-mono
+
+    departure-mono
   ];
 }

@@ -1,5 +1,7 @@
 { pkgs, ... }:
 {
+  boot.kernelPackages = pkgs.linuxPackages_latest;
+
   imports = [
     ../../modules/common
     ../../modules/nixos

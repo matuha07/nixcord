@@ -1,6 +1,7 @@
 { pkgs, ... }:
 {
-  services.xserver.enable = true;
+  services.xserver.enable = false;
+  programs.xwayland.enable = true;
   hardware.amdgpu.overdrive.enable = true;
 
   environment.systemPackages = with pkgs; [

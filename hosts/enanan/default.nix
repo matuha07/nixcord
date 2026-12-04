@@ -11,6 +11,7 @@
     ./network.nix
     ./kde.nix
     ./hardware.nix
+    ./disko.nix
   ];
 
   boot.kernelParams = [

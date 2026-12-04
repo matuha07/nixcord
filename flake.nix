@@ -57,6 +57,7 @@
             home-manager.useUserPackages = true;
             home-manager.users.motya = import ./modules/common/home-manager.nix;
           }
+          disko.nixosModules.default
           agenix.nixosModules.default
           chaotic.nixosModules.default
         ];

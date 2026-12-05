@@ -32,4 +32,10 @@
 
     home = "/home/motya";
   };
+
+  environment.shells = [
+    pkgs.nushell
+    "/bin/bash"
+    "/run/current-system/sw/bin/nu"
+  ];
 }

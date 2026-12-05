@@ -2,6 +2,7 @@
   description = "motya's nix configuration";
 
   inputs = {
+    nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     nix-darwin.url = "github:nix-darwin/nix-darwin/master";
@@ -46,6 +47,7 @@
         ];
       };
 
+
       nixosConfigurations."enanan" = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
         specialArgs = { inherit inputs; };
@@ -57,6 +59,7 @@
             home-manager.useUserPackages = true;
             home-manager.users.motya = import ./modules/common/home-manager.nix;
           }
+
           disko.nixosModules.default
           agenix.nixosModules.default
           chaotic.nixosModules.default

@@ -38,5 +38,19 @@ in
     boot.kernelPackages = lib.mkForce eacKernelPackages;
   };
 
+  boot.loader.systemd-boot.extraInstallCommands = ''
+    for kernel in /boot/EFI/nixos/*-bzImage.efi; do
+      [ -f "$kernel" ] || continue
+
+      case "$kernel" in
+        *cachyos-eac*)
+          continue
+          ;;
+      esac
+
+      ${pkgs.sbctl}/bin/sbctl sign "$kernel"
+    done
+  '';
+
   boot.plymouth.enable = true;
 }

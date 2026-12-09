@@ -6,7 +6,7 @@
 
     package = pkgs.caddy.withPlugins {
       plugins = ["github.com/empressmarissa/caddy-dns-spaceship@v1.2.0"];
-      hash = "sha256-n2VvdSXuvC7QMdSEaQfGGaBMDNzCYAjXB+WIzfnMbts=";
+      hash = "sha256-RJERjaSgB3sVMPdmMfQgfCcjs+qMPXgz1/4sMr3Wc9Q=";
     };
 
     environmentFile = config.age.secrets.spaceship-env.path;

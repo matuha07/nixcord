@@ -7,7 +7,6 @@
     ../../modules/nixos
     ../../secrets/agenix-module.nix
     ./hardware-configuration.nix
-    ./ssh.nix
     ./immich.nix
     ./caddy.nix
     ./firewall.nix
@@ -17,6 +16,7 @@
     ./prowlarr.nix
     ./flaresolverr.nix
     ./slskd.nix
+    ./packages.nix
     ./monitoring
   ];
 
@@ -36,9 +36,6 @@
   users.groups.media = {};
 
   services.cloudflare-warp.enable = true;
-  environment.systemPackages = [
-       pkgs.cloudflare-warp
-  ];
 
   hardware.enableRedistributableFirmware = true;
 }

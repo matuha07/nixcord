@@ -1,19 +1,4 @@
 { pkgs, lib, ... }:
-let
-  eacKernelPackages = pkgs.linuxPackages_cachyos-eac-bin.extend (
-    final: prev: {
-      kernel = prev.kernel.overrideAttrs (old: {
-        nativeBuildInputs = (old.nativeBuildInputs or [ ]) ++ [
-          pkgs.kmod
-        ];
-
-        postInstall = (old.postInstall or "") + ''
-          depmod -b "$out" -a ${lib.escapeShellArg prev.kernel.modDirVersion}
-        '';
-      });
-    }
-  );
-in
 {
   boot.kernelParams = [
     "quiet"
@@ -35,7 +20,7 @@ in
   );
 
   specialisation.eac.configuration = {
-    boot.kernelPackages = lib.mkForce eacKernelPackages;
+    boot.kernelPackages = lib.mkForce pkgs.linuxPackages_cachyos-eac-bin;
   };
 
   boot.loader.systemd-boot.extraInstallCommands = ''

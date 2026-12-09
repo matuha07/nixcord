@@ -20,11 +20,14 @@
     fzf
     neovim
     nushell
+    unzip
+    dust
+    duf
+    ncdu
+    iperf3
+    jq
+    file
 
-    # code
-    gcc
-    pnpm
-    nodejs
     gh
   ];
 }

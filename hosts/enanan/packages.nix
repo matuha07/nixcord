@@ -29,10 +29,7 @@ in
     wine64
     lutris
     heroic
-
-    file
-    pciutils
-    usbutils
+    amdgpu_top
   ];
 
   programs.virt-manager.enable = true;

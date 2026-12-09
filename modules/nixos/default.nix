@@ -8,5 +8,6 @@
     ./virtualization.nix
     ./docker.nix
     ./kernel.nix
+    ./ssh.nix
   ];
 }

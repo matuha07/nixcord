@@ -8,9 +8,10 @@
 
   environment.systemPackages = [
     pkgs.nix-output-monitor
-    pkgs.nh
     pkgs.nixd
     pkgs.nixfmt
+    pkgs.nix-index
+    pkgs.nix-tree
   ];
 
   programs.nh = {
@@ -21,7 +22,10 @@
         dates = "weekly";
         extraArgs = "--keep 5 --keep-since 14d";
     };
-    flake = "/home/motya/nixcord";
+    flake =
+      if pkgs.stdenv.hostPlatform.isDarwin
+      then "/Users/motya/nixcord"
+      else "/home/motya/nixcord";
   };
 
   nix.settings = {

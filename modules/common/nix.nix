@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, lib, ... }:
 {
 
   nix.settings.experimental-features = [
@@ -17,11 +17,11 @@
   programs.nh = {
     enable = true;
 
-    clean = {
-        enable = true;
-        dates = "weekly";
-        extraArgs = "--keep 5 --keep-since 14d";
-    };
+    clean = lib.mkIf pkgs.stdenv.hostPlatform.isLinux {
+       enable = true;
+       dates = "weekly";
+       extraArgs = "--keep 5 --keep-since 14d";
+     };
     flake =
       if pkgs.stdenv.hostPlatform.isDarwin
       then "/Users/motya/nixcord"

@@ -18,6 +18,7 @@
     ./slskd.nix
     ./packages.nix
     ./monitoring
+    ./forgejo.nix
   ];
 
   networking.hostName = "kanade";

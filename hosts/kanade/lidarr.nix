@@ -1,7 +1,5 @@
 {lib, ...}:
 {
-  imports = [ ./lidarr-metadata/module.nix ];
-
   services.lidarr = {
     enable = true;
     openFirewall = true;

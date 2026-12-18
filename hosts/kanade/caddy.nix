@@ -42,8 +42,8 @@
       reverse_proxy http://127.0.0.1:9696
     '';
 
-    virtualHosts."grafana.coughing.baby".extraConfig = ''
-      reverse_proxy http://127.0.0.1:3000
+    virtualHosts."beszel.coughing.baby".extraConfig = ''
+      reverse_proxy http://127.0.0.1:8090
     '';
 
   };

@@ -6,5 +6,8 @@
     slskd = {
       file = ./slskd.age;
     };
+    beszel = {
+      file = ./beszel.age;
+    };
   };
 }

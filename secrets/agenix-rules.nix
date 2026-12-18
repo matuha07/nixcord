@@ -7,4 +7,5 @@ in
 {
   "spaceship-env.age".publicKeys = [ motyaEnanan motyaAmia system ];
   "slskd.age".publicKeys = [ motyaEnanan motyaAmia system ];
+  "beszel.age".publicKeys = [ motyaEnanan motyaAmia system ];
 }

@@ -10,7 +10,6 @@
 
   systemd.services.lidarr.serviceConfig = {
     ProtectHome = lib.mkForce "tmpfs";
-    BindPaths = [ "/home/media"
-      "/home/motya/music-sorted" ];
+    BindPaths = [ "/home/media" ];
   };
 }

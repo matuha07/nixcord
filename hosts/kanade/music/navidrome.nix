@@ -2,7 +2,6 @@
 {
   services.navidrome = {
     enable = true;
-    openFirewall = true;
     settings = {
       MusicFolder = "/home/media/music";
       ListenBrainz.BaseURL = "http://127.0.0.1:4110/apis/listenbrainz/1";

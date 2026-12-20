@@ -2,7 +2,6 @@
 {
   services.prowlarr = {
     enable = true;
-    openFirewall = true;
     dataDir = "/home/media/prowlarr";
   };
 

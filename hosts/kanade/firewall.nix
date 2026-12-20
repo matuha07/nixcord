@@ -1,6 +1,10 @@
 {
   networking.firewall.checkReversePath = "loose";
+
   networking.firewall.allowedTCPPorts = [ 80 443 ];
+  networking.firewall.interfaces.tailscale0.allowedTCPPorts = [ 22 ];
+  networking.firewall.interfaces.enp3s0.allowedTCPPorts = [ 22 ];
+
   networking.firewall.interfaces.wg1.allowedTCPPorts = [ 50300 ];
   networking.firewall.interfaces.wg2.allowedTCPPorts = [ 3001 4110 ];
 

@@ -3,7 +3,7 @@
   services.beszel.hub = {
       enable = true;
       environment = {
-        APP_URL = "http://localhost:8090";
+        APP_URL = "http://beszel.coughing.baby";
       };
     };
 

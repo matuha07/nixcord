@@ -2,7 +2,6 @@
 {
   services.slskd = {
     enable = true;
-    openFirewall = true;
     user = "slskd";
     group = "media";
     environmentFile = config.age.secrets.slskd.path;

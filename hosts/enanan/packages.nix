@@ -1,16 +1,10 @@
 { inputs, pkgs, ... }:
 
-let
-  stable = import inputs.nixpkgs-stable {
-    system = pkgs.stdenv.hostPlatform.system;
-    config.allowUnfree = true;
-  };
-in
 {
 
   environment.systemPackages = with pkgs; [
     telegram-desktop
-    stable.discord
+    discord
     inputs.helium.packages.x86_64-linux.default
 
     zed-editor

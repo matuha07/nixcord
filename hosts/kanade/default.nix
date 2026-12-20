@@ -5,21 +5,18 @@
   imports = [
     ../../modules/common
     ../../modules/nixos
+    ./monitoring
+    ./music
     ../../secrets/agenix-module.nix
     ./hardware-configuration.nix
     ./immich.nix
     ./caddy.nix
     ./firewall.nix
     ./qbittorrent.nix
-    ./navidrome.nix
-    ./lidarr.nix
     ./prowlarr.nix
     ./flaresolverr.nix
-    ./slskd.nix
     ./packages.nix
-    ./monitoring
     ./forgejo.nix
-    ./koito.nix
   ];
 
   networking.hostName = "kanade";
@@ -36,8 +33,6 @@
   };
 
   users.groups.media = {};
-
-  services.cloudflare-warp.enable = true;
 
   hardware.enableRedistributableFirmware = true;
 }

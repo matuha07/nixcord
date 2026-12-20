@@ -12,6 +12,7 @@
     ./kde.nix
     ./hardware.nix
     ./disko.nix
+    ./virtualization.nix
   ];
 
   boot.kernelParams = [

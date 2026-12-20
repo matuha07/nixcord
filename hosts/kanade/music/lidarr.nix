@@ -2,7 +2,6 @@
 {
   services.lidarr = {
     enable = true;
-    openFirewall = true;
     user = "lidarr";
     group = "media";
     dataDir = "/home/media/lidarr";

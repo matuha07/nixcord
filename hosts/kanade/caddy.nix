@@ -49,5 +49,9 @@
     virtualHosts."koito.coughing.baby".extraConfig = ''
       reverse_proxy http://127.0.0.1:4110
     '';
+
+    virtualHosts."http://koito.bigboobs.dev".extraConfig = ''
+      reverse_proxy http://127.0.0.1:4110
+    '';
   };
 }

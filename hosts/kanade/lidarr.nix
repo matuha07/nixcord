@@ -11,5 +11,6 @@
   systemd.services.lidarr.serviceConfig = {
     ProtectHome = lib.mkForce "tmpfs";
     BindPaths = [ "/home/media" ];
+    UMask = "0002";
   };
 }

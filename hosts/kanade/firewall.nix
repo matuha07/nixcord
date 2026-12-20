@@ -11,4 +11,18 @@
   networking.wg-quick.interfaces.wg2 = {
     configFile = "/etc/wireguard/wg_git.conf";
   };
+
+  services.zapret = {
+      enable = true;
+      whitelist = [
+        "archive.org"
+      ];
+      params = [
+        "--dpi-desync-any-protocol=1"
+        "--dpi-desync=disorder"
+        "--dpi-desync-ttl=1"
+        "--dpi-desync-autottl=2"
+        "--dpi-desync-repeats=2"
+      ];
+    };
 }

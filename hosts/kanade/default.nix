@@ -19,6 +19,7 @@
     ./packages.nix
     ./monitoring
     ./forgejo.nix
+    ./koito.nix
   ];
 
   networking.hostName = "kanade";

@@ -46,5 +46,8 @@
       reverse_proxy http://127.0.0.1:8090
     '';
 
+    virtualHosts."koito.coughing.baby".extraConfig = ''
+      reverse_proxy http://127.0.0.1:4110
+    '';
   };
 }

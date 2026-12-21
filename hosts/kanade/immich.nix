@@ -3,8 +3,9 @@
   services.immich = {
     enable = true;
     port = 2386;
+    host = "127.0.0.1";
     mediaLocation = "/home/media/immich";
-    machine-learning.enable = true;
+    machine-learning.enable = false;
   };
 
   users.users.immich = {
@@ -16,12 +17,6 @@
 
   systemd.services.immich-server.serviceConfig = {
     ProtectHome = lib.mkForce "tmpfs";
-    BindPaths = [ "/home/media" ];
+    BindPaths = [ "/home/media/immich" ];
   };
-
-  systemd.services.immich-machine-learning.serviceConfig = {
-    ProtectHome = lib.mkForce "tmpfs";
-    BindPaths = [ "/home/media" ];
-  };
-
 }
